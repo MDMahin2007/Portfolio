@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Developer Portfolio</title>
+    <link id="icon" rel="icon" href="./images/icons/icon.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/portfolio.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/d7b7563d24.js" crossorigin="anonymous"></script>
+</head>
+
+<body class="open-sans-normal">
+    <header class="header secondary-bg">
+        <nav id="home" class="home">
+            <h3 onclick="location.href='./index.html'" class="nav-title">Ma<span class="text-primary">h</span>in.dev</h3>
+            <ul>
+                <li><a class="dark-2" href="#home">Home</a></li>
+                <li><a class="dark-2" href="#about">About</a></li>
+                <li><a class="dark-2" href="#skill">Skills</a></li>
+                <li><a class="dark-2" href="#service">Service</a></li>
+                <li><a class="dark-2" href="#projects">Project</a></li>
+                <li><a class="dark-2" href="#clients">Clients</a></li>
+                <li><a href="#contact"><button class="btn-primary"><i class="fa-solid fa-envelope"></i> Contact</button></a></li>
+            </ul>
+        </nav>
+        <div class="banner">
+            <div class="banner-content">
+                <h4 class="banner-greetings dark-2">Hi, I am</h4>
+                <h1 class="banner-title">MD Mahin</h1>
+                <p>
+                    I'm skilled in
+                    <span class="typed"
+                        data-typed-items="HTML, CSS, Bootstrap, Tailwind CSS, JavaScript, jQuery, React.js, node.js. express.js, MongoDB, PHP, Laravel, MySQLi, WordPress"></span>
+                </p>
+                <p class="banner-description">
+                    MERN Stack Web Developer.
+                    I build modern responsive websites and web applications.
+                </p>
+                <button onclick="location.href='./project.html'" class="btn-primary"><i
+                        class="fa-solid fa-download"></i> Download CV</button>
+                <button onclick="location.href='./contact.html'" class="btn-primary"><i class="fa-solid fa-phone"></i>
+                    Hire Me</button>
+            </div>
+            <img class="banner-profile-pic" src="./images/Mahin.png" alt="My picture">
+        </div>
+    </header>
+    <main>
+        <section class="about secondary-bg" id="about">
+            <div class="container">
+                <div class="profile-wrapper">
+                    <div class="profile-image">
+                        <img src="./images/Mahin.png" alt="Profile">
+                    </div>
+                </div>
+                <div class="about-content">
+                    <h2 class="title reveal">About<span> Me</span></h2>
+                    <div class="underline reveal"></div>
+                    <p class="desc reveal">I am a passionate<strong> Full-Stack
+                            Developer </strong>dedicated to building modern, scalable, and secure web applications. I
+                        enjoy
+                        building responsive, user-friendly, and visually appealing websites that provide
+                        real value to users.
+                        With a strong eye for design and clean coding practices, I focus on creating simple, sleek, and
+                        functional websites that meet client needs. I have successfully collaborated with multiple
+                        clients,
+                        delivering projects on time and within budget, while ensuring high-quality results.
+                        My goal is to work with international clients as a freelance developer, continuously improving
+                        my
+                        skills
+                        and creating web experiences that make an impact.</p>
+
+                    <div class="stats-grid">
+                        <div class="stat-card blue-border reveal delay-1">
+                            <h3 class="blue-text">30+</h3>
+                            <p>PROJECTS DONE</p>
+                        </div>
+                        <div class="stat-card green-border reveal delay-2">
+                            <h3 class="green-text">2+ Years</h3>
+                            <p>EXPERIENCE</p>
+                        </div>
+                        <div class="stat-card purple-border reveal delay-3">
+                            <h3 class="purple-text">100+</h3>
+                            <p>HAPPY CLIENTS</p>
+                        </div>
+                    </div>
+                    <div class="tech-stack reveal delay-4">
+                        <h4 class="tech-title">Technical Prowess</h4>
+                        <div class="tags">
+                            <span>TypeScript</span>
+                            <span>React</span>
+                            <span>NextJS</span>
+                            <span>NodeJS</span>
+                            <span>ExpressJS</span>
+                            <span>Prisma</span>
+                            <span>MongoDB</span>
+                        </div>
+                    </div>
+                    <div class="actions reveal delay-5">
+                        <button onclick="location.href=''" class="btn-primary"><i class="fa-solid fa-diagram-project"></i>
+                            My Projects</button>
+                        <button onclick="location.href=''" class="btn-primary"><i class="fab fa-github"></i>
+                            GitHub</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="skills secondary-bg" id="skill">
+            <h3 class="section-title text-center">My Skills</h3>
+            <p class="section-description text-center">I specialize in the MERN ecosystem and modern frontend tooling,
+                always delivering clean, scalable, and user-friendly applications.</p>
+            <div class="skill-grid">
+                <div class="skill-card">
+                    <img class="skill-icon" src="./images/icons/js.png" alt="JavaScript logo">
+                    <h4>JavaScript</h4>
+                    <span class="skill-level advanced">Advanced</span>
+                </div>
+                <div class="skill-card">
+                    <img class="skill-icon" src="./images/icons/react.png" alt="React logo">
+                    <h4>React</h4>
+                    <span class="skill-level advanced">Advanced</span>
+                </div>
+                <div class="skill-card">
+                    <img class="skill-icon" src="./images/icons/nextjs.png" alt="NextJS logo">
+                    <h4>NextJS</h4>
+                    <span class="skill-level advanced">Advanced</span>
+                </div>
+                <div class="skill-card">
+                    <img class="skill-icon" src="./images/icons/typescript.png" alt="TypeScript logo">
+                    <h4>TypeScript</h4>
+                    <span class="skill-level intermediate">Intermediate</span>
+                </div>
+                <div class="skill-card">
+                    <img class="skill-icon" src="./images/icons/tailwind.png" alt="Tailwind CSS logo">
+                    <h4>Tailwind CSS</h4>
+                    <span class="skill-level advanced">Advanced</span>
+                </div>
+                <div class="skill-card">
+                    <img class="skill-icon" src="./images/icons/Prisma.png" alt="Prisma logo">
+                    <h4>Prisma</h4>
+                    <span class="skill-level intermediate">Intermediate</span>
+                </div>
+                <div class="skill-card">
+                    <img class="skill-icon" src="./images/icons/nodejs.png" alt="NodeJS logo">
+                    <h4>NodeJS</h4>
+                    <span class="skill-level advanced">Advanced</span>
+                </div>
+                <div class="skill-card">
+                    <img class="skill-icon" src="./images/icons/ExpressJS.png" alt="ExpressJS logo">
+                    <h4>ExpressJS</h4>
+                    <span class="skill-level advanced">Advanced</span>
+                </div>
+                <div class="skill-card">
+                    <img class="skill-icon" src="./images/icons/Redux.png" alt="Redux logo">
+                    <h4>Redux</h4>
+                    <span class="skill-level intermediate">Intermediate</span>
+                </div>
+                <div class="skill-card">
+                    <img class="skill-icon" src="./images/icons/PostgreSQL.png" alt="PostgreSQL logo">
+                    <h4>PostgreSQL</h4>
+                    <span class="skill-level intermediate">Intermediate</span>
+                </div>
+                <div class="skill-card">
+                    <img class="skill-icon" src="./images/icons/mongo.png" alt="MongoDB logo">
+                    <h4>MongoDB</h4>
+                    <span class="skill-level advanced">Advanced</span>
+                </div>
+                <div class="skill-card">
+                    <img class="skill-icon" src="./images/icons/Mongoose.png" alt="Mongoose logo">
+                    <h4>Mongoose</h4>
+                    <span class="skill-level intermediate">Intermediate</span>
+                </div>
+                <div class="skill-card">
+                    <img class="skill-icon" src="./images/icons/Firebase.png" alt="Firebase logo">
+                    <h4>Firebase</h4>
+                    <span class="skill-level intermediate">Intermediate</span>
+                </div>
+            </div>
+        </section>
+        <section class="Services secondary-bg" id="service">
+            <h2 id="our">Our Service</h2>
+            <div class="service_wrapper">
+                <div class="content">
+                    <h3>Solution We <br> Provide</h3>
+                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quae nostrum eos minus officiis aliquid
+                        sed quas tempora cumque sint ipsam.</p>
+                    <div class="buttons">
+                        <button onclick="location.href='./project.html'">View My Project</button>
+                        <button onclick="location.href='./contact.html'">Contact ME</button>
+                    </div>
+                </div>
+                <div class="service_contaner">
+                    <div class="service">
+                        <div class="service_Title">
+                            <h2>Visual Design</h2>
+                            <i class="ri-add-fill"></i>
+                        </div>
+                        <div class="service_description">
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. In, quas!</p>
+                            <ul>
+                                <li>Interface Design</li>
+                                <li>Creating Design Systems</li>
+                                <li>UI Kits</li>
+                                <li>User Experience Development</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="service">
+                        <div class="service_Title">
+                            <h2>Design Systems</h2>
+                            <i class="ri-add-fill"></i>
+                        </div>
+                        <div class="service_description">
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. In, quas!</p>
+                            <ul>
+                                <li>Interface Design</li>
+                                <li>Creating Design Systems</li>
+                                <li>UI Kits</li>
+                                <li>User Experience Development</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="project secondary-bg" id="projects">
+            <h2>My Project</h2>
+            <p>A showcase of my recent works — built with modern technologies and clean UI/UX. Explore the live demos or
+                check the source code!</p>
+            <div class="project-grid">
+                <div class="project-card">
+                    <h4>No projects found.</h4>
+                        <p>Check back later or explore my GitHub!</p>
+                </div>
+                <button onclick="location.href='./project.html'" class="project-card">
+                    <a>More Projects</a>
+                </button>
+            </div>
+        </section>
+        <section class="clients" id="clients">
+            <h3 class="section-title text-center">Client Feedback</h3>
+            <p class="section-description text-center">Trusted by businesses and startups for clean, secure MERN web
+                applications with strong UX and performance.</p>
+            <div class="client-grid">
+                <div class="client-card">
+                    <h4>No Client found.</h4>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Qui doloremque consequuntur aut ad.
+                        Fugiat blanditiis, dolor magnam ex nam ut.</p>
+                </div>
+            </div>
+        </section>
+        <section class="footer1">
+            <div class="secondary-bg1" id="contact">
+                <div class="footer-column">
+                    <h3 class="section-title">Let’s Connect And Make An Impact</h3>
+                    <p class="inbox">My inbox is always open—let’s connect, collaborate, and create something amazing.
+                    </p>
+                    <div class="info">
+                        <div class="address">
+                            <i class="bi bi-geo-alt"></i>
+                            <h4>Location:</h4>
+                            <p>Dhaka,Bangladesh</p>
+                        </div>
+                        <div class="email">
+                            <i class="bi bi-envelope"></i>
+                            <h4>Email:</h4>
+                            <p>mdmahinuddin832@gmail.com</p>
+                        </div>
+                        <div class="phone">
+                            <i class="bi bi-phone"></i>
+                            <h4>Number:</h4>
+                            <p>+8801822377606</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3 class="section-title">Let’s Inbox me</h3>
+                    <form action="">
+                        <input type="text" name="" id="" placeholder="Your Name">
+                        <input type="number" name="" id="" placeholder="Your Number">
+                        <input type="email" name="" id="" placeholder="Your Email">
+                        <textarea name="" id="" cols="30" rows="20" placeholder="Message"></textarea>
+                        <button class="btn-primary" type="submit" value="Submit"><i class="fa-solid fa-check"></i> SEND</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer">
+            <div class="footer-container">
+                <div class="mmn">
+                    <h2>MD Mahin</h2>
+                    <p>Full Stack Developer • Building Scalable Web Apps</p>
+                </div>
+                <nav class="footer-links">
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skill">Skills</a></li>
+                        <li><a href="#service">Service</a></li>
+                        <li><a href="#projects">Project</a></li>
+                        <li><a href="#clients">Clients</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="social-icons">
+                    <a href="" alt="facebook"><i class="bi bi-facebook"></i></a>
+                    <a href="" alt="instagram"><i class="bi bi-instagram"></i></a>
+                    <a href="" alt="twitter"><i class="bi bi-twitter-x"></i></a>
+                    <a href="" alt="gtihub"><i class="bi bi-github"></i></a>
+                    <a href="" alt="linkedin"><i class="bi bi-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="copycre">
+                <div class="copyright">
+                    © Copyright 2026 <strong>MD Mahin.dev</strong>. All Rights Reserved
+                </div>
+                <div class="credit">
+                    Designed by <strong>💖<span>MD Mahin</span></strong>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
